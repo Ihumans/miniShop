@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+*{
+    font-family: 'poppins';
+    line-height: 110.00000000000001%;
+}
+
+@theme {
+  --color-main-black: rgba(34, 34, 34, 1);
+  --color-main-gray: rgba(145, 142, 155, 1);
+}
